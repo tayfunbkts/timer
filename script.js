@@ -1,6 +1,6 @@
-// Hedef: 18 Aralık 2026, saat 16:30 — Türkiye saati (UTC+03:00).
+// Hedef: 26 Şubat 2027, saat 16:30 — Türkiye saati (UTC+03:00).
 // Türkiye 2026 yılında UTC+03:00 kullandığı için hedefi bu offset ile tanımlıyoruz.
-const targetDate = new Date("2026-12-18T16:30:00+03:00");
+const targetDate = new Date("2027-02-26T16:30:00+03:00");
 
 const fields = {
   days: document.getElementById("days"),
